@@ -1,0 +1,26 @@
+:root { --lime: #D0FFA4; --night: #000181; --violet: #E8A0FF; --blue: #006EE9; --sky: #83E7FF; }
+body {
+  background: var(--sky) url('../image/background.jpg') center / cover fixed;
+  color: var(--night);
+  font-family: "Courier New", "Lucida Console", monospace;
+  font-weight: 600;
+}
+h1, h2, h5, .navbar-brand { font-family: "Lucida Console", "Courier New", monospace; font-weight: 700; text-transform: uppercase; }
+h1 { display: inline-block; background: var(--night); color: var(--lime); padding: .4rem .8rem; border-radius: 10px; }
+.atas { background: var(--night); border-bottom: 5px solid var(--violet); }
+.atas .navbar-brand { color: var(--lime); }
+.atas .navbar-brand::before { content: "★ "; color: var(--violet); }
+.atas a { color: var(--sky); text-decoration: none; }
+.atas a:hover { color: var(--lime); }
+/* kartu bergaya jendela komputer lama */
+.tiket { background: #fff; border: 3px solid var(--night); border-radius: 16px; box-shadow: 6px 6px 0 var(--blue); padding: 1.25rem; height: 100%; overflow: hidden; }
+.tiket .sobek { border-top: 3px dashed var(--violet); margin-top: 1rem; padding-top: 1rem; }
+.foto { display: block; width: calc(100% + 2.5rem); max-width: none; margin: -1.25rem -1.25rem 1rem; aspect-ratio: 3 / 2; object-fit: cover; border-bottom: 3px solid var(--night); }
+.btn { border: 2px solid var(--night); border-radius: 50px; font-weight: 700; }
+.btn-primary { background: var(--blue); border-color: var(--night); color: #fff; }
+.btn-primary:hover { background: var(--violet); border-color: var(--night); color: var(--night); }
+.btn-outline-primary { background: var(--lime); border-color: var(--night); color: var(--night); }
+.form-control { border: 2px solid var(--night); background: #fff; }
+.table th { background: var(--night); color: var(--lime); }
+.sempit { max-width: 440px; margin: auto; }
+@media print { nav, .btn { display: none; } body { background: #fff; } }
