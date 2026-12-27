@@ -1,4 +1,4 @@
-const TOKEN = 't3i0x3s6p7a4ce';
+const TOKEN = 'JOSJISS';
 const tab = n => SpreadsheetApp.getActive().getSheetByName(n);
 const teks = v => typeof v === 'string' ? "'" + v : v;
 
