@@ -1,5 +1,10 @@
 <?php
-require_once __DIR__ . '/config.php';
+if (file_exists(__DIR__ . '/config.php')) {
+    require_once __DIR__ . '/config.php';
+} else {
+    define('API_URL', getenv('API_URL'));
+    define('API_TOKEN', getenv('API_TOKEN'));
+}
 session_start();
 date_default_timezone_set('Asia/Jakarta');
 $_SESSION['csrf'] ??= bin2hex(random_bytes(16));
