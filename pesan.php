@@ -15,7 +15,7 @@ include 'navbar.php'; ?>
   <label>Jumlah tiket (maks. 4)</label>
   <input class="form-control mb-2" type="number" id="qty" name="qty" min="1" max="4" value="1" required>
   <p>Total bayar: <b id="total"></b></p>
-  <p>Transfer (simulasi): Bank Contoh 000-000-000</p>
+  <p>Transfer BRI : 2457-19927-99875</p>
   <input class="form-control mb-3" type="url" name="bukti" placeholder="Link bukti bayar" required>
   <button class="btn btn-primary w-100">Kirim pesanan</button>
 </form>
